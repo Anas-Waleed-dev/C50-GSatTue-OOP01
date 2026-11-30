@@ -15,14 +15,28 @@ namespace Assignment_OOP1
             //• A GetFullAddress() method that returns the complete address as one string.
             //Create one DeliveryAddress value, copy it into a second variable, modify the copy, and print both values to prove that
             //the original did not change. 
-            DeliveryAddress d1 = new DeliveryAddress("Tanta", "AlBaher Street", 12);
+            //DeliveryAddress d1 = new DeliveryAddress("Tanta", "AlBaher Street", 12);
 
-            DeliveryAddress d2 = d1;
-            d2.BuildingNumber = 20;
-            d2.City = "Cairo";
-            d2.Street = "Makram";
-            Console.WriteLine(d1.GetFullAddress());
-            Console.WriteLine(d2.GetFullAddress());
+            //DeliveryAddress d2 = d1;
+            //d2.BuildingNumber = 20;
+            //d2.City = "Cairo";
+            //d2.Street = "Makram";
+            //Console.WriteLine(d1.GetFullAddress());
+            //Console.WriteLine(d2.GetFullAddress());
+            #endregion
+            #region  Practical Question 2
+            //Practial Question 2
+            DeliveryAddress address = new DeliveryAddress("Cair ", "Tahrir", 15);
+
+
+            Shipment shipment = new Shipment("Ship", "Phone", 50, 100, address);
+            
+
+            shipment.PrintShipment();
+
+
+
+
             #endregion
         }
     }
